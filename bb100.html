@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The BB 100 — Binary Bridge Ghana's commitment to 100 open-source solutions for Ghana. Browse all projects." />
+  <title>BB 100 Initiative | Binary Bridge Ghana</title>
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="BB 100 Initiative | Binary Bridge Ghana" />
+  <meta property="og:description" content="The BB 100 — Binary Bridge Ghana's commitment to 100 open-source solutions for Ghana. Browse all projects." />
+  <meta property="og:url" content="https://binarybridgeghana.com/bb100.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://binarybridgeghana.com/assets/logo.png" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BB 100 Initiative | Binary Bridge Ghana" />
+  <meta name="twitter:description" content="The BB 100 — Binary Bridge Ghana's commitment to 100 open-source solutions for Ghana. Browse all projects." />
+  <meta name="twitter:image" content="https://binarybridgeghana.com/assets/logo.png" />
+  <meta name="twitter:site" content="@BBGhana" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .bb100-page-hero {
+      padding: 140px 0 72px;
+      text-align: center;
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(0,86,210,0.18) 0%, transparent 70%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .bb100-page-hero .section-label { justify-content: center; }
+    .bb100-page-hero .hero-title { font-size: clamp(2.4rem,6vw,4.2rem); margin-bottom: 20px; }
+    .bb100-page-hero p { max-width: 620px; margin: 0 auto 36px; color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .hero-stats-row { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
+    .hero-stat-item { text-align: center; }
+    .hero-stat-item .num { font-size: 2.4rem; font-weight: 800; color: var(--green); font-family: var(--font-mono); }
+    .hero-stat-item .lbl { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    .bb100-listing { padding: 64px 0 100px; }
+    .listing-controls { display: flex; flex-direction: column; gap: 20px; margin-bottom: 40px; }
+    .listing-search { position: relative; }
+    .listing-search input {
+      width: 100%; padding: 14px 18px 14px 48px;
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius); color: var(--text-primary);
+      font-family: var(--font-body); font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+    .listing-search input:focus { outline: none; border-color: var(--blue); }
+    .listing-search input::placeholder { color: var(--text-muted); }
+    .listing-search svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+    .no-results { text-align: center; padding: 80px 20px; color: var(--text-muted); }
+    .no-results svg { margin-bottom: 16px; display: block; margin-left: auto; margin-right: auto; }
+    .back-home { display: inline-flex; align-items: center; gap: 8px; color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; margin-bottom: 8px; }
+    .back-home:hover { color: var(--blue-light); }
+    .project-card-link { text-decoration: none; display: block; }
+    .project-card-link .project-card { cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+    .project-card-link:hover .project-card { transform: translateY(-4px); border-color: var(--blue); box-shadow: 0 12px 40px rgba(0,86,210,0.15); }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar" class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+        </div>
+        <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="bb100.html" class="nav-link active-link">BB 100</a></li>
+        <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+        <li><a href="index.html#team" class="nav-link">Team</a></li>
+        <li><a href="manifesto.html" class="nav-link">Manifesto</a></li>
+        <li><a href="index.html#contact" class="nav-link nav-cta">Join Us</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="bb100-page-hero">
+    <div class="container">
+      <div class="section-label">The Flagship Initiative</div>
+      <h1 class="hero-title">The <span class="gradient-text">BB 100</span> Initiative</h1>
+      <p>100 open-source solutions, engineered for Ghana. Every project is fully documented, publicly available, and built to solve a real local problem. Browse the full roadmap below.</p>
+      <div class="hero-stats-row">
+        <div class="hero-stat-item"><div class="num">100</div><div class="lbl">Total Projects</div></div>
+        <div class="hero-stat-item"><div class="num">25</div><div class="lbl">Digital & AI</div></div>
+        <div class="hero-stat-item"><div class="num">25</div><div class="lbl">IoT & Arduino</div></div>
+        <div class="hero-stat-item"><div class="num">25</div><div class="lbl">Engineering</div></div>
+        <div class="hero-stat-item"><div class="num">25</div><div class="lbl">AI + Creative</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTING -->
+  <section class="bb100-listing">
+    <div class="container">
+      <div class="listing-controls">
+        <div class="listing-search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="search-input" placeholder="Search projects by name, tech, or keyword…" />
+        </div>
+        <div class="domain-filters">
+          <button class="filter-btn active" data-filter="all">All <span class="filter-count" id="fc-all">100</span></button>
+          <button class="filter-btn" data-filter="digital">🔵 Digital &amp; AI <span class="filter-count" id="fc-digital">25</span></button>
+          <button class="filter-btn" data-filter="iot">🟢 IoT &amp; Arduino <span class="filter-count" id="fc-iot">25</span></button>
+          <button class="filter-btn" data-filter="engineering">🟠 Engineering <span class="filter-count" id="fc-engineering">25</span></button>
+          <button class="filter-btn" data-filter="ai">🟣 AI + Creative <span class="filter-count" id="fc-ai">25</span></button>
+        </div>
+      </div>
+
+      <div class="grid-controls" id="grid-controls">
+        <div class="grid-showing">Showing <strong id="showing-count">12</strong> of <strong id="total-count">100</strong> projects</div>
+        <div class="grid-btns">
+          <button class="btn btn-secondary" id="show-more-btn">Load More ↓</button>
+          <button class="btn btn-ghost" id="show-all-btn">Show All</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+
+      <div class="no-results" id="no-results" style="display:none">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <p>No projects match your search. Try a different keyword.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+            </div>
+            <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+          </div>
+          <p class="footer-tagline">Empowering the next generation of Ghanaian full-stack builders.</p>
+          <div class="footer-social">
+            <a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer" class="social-btn" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="mailto:binarybridgegh@gmail.com" class="social-btn" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="index.html#about">About BBG</a></li>
+            <li><a href="bb100.html">BB 100 Initiative</a></li>
+            <li><a href="index.html#programs">Programs</a></li>
+            <li><a href="index.html#team">Core Team</a></li>
+            <li><a href="manifesto.html">Manifesto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h5>Connect</h5>
+          <ul>
+            <li><a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="mailto:binarybridgegh@gmail.com">Email Us</a></li>
+            <li><a href="index.html#contact">Join the Team</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Binary Bridge Ghana. Built with 01s and 10s in 🇬🇭 Ghana.</p>
+        <p class="footer-motto">Build First. Bridge Always.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects-data.js"></script>
+  <script>
+    // Navbar
+    const nb = document.getElementById('navbar');
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+
+    // Grid rendering
+    const grid = document.getElementById('projects-grid');
+    const noRes = document.getElementById('no-results');
+    const showingEl = document.getElementById('showing-count');
+    const totalEl = document.getElementById('total-count');
+    const gridCtrl = document.getElementById('grid-controls');
+    const showMoreBtn = document.getElementById('show-more-btn');
+    const showAllBtn = document.getElementById('show-all-btn');
+    const CARDS_PER_PAGE = 12;
+
+    let currentFilter = 'all';
+    let searchQuery = '';
+    let visibleCount = CARDS_PER_PAGE;
+    let showingAll = false;
+
+    function domainClass(d) {
+      return d === 'engineering' ? 'eng' : d;
+    }
+
+    function tagHtml(tags) {
+      return tags.slice(0,3).map(t => `<span>${t}</span>`).join('');
+    }
+
+    function getFiltered() {
+      return BB100_PROJECTS.filter(p => {
+        const matchDomain = currentFilter === 'all' || p.domain === currentFilter;
+        const q = searchQuery.toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.description.toLowerCase().includes(q) || p.techStack.some(t => t.toLowerCase().includes(q));
+        return matchDomain && matchSearch;
+      });
+    }
+
+    function render() {
+      const filtered = getFiltered();
+      const total = filtered.length;
+      const toShow = showingAll ? filtered : filtered.slice(0, visibleCount);
+
+      grid.innerHTML = '';
+
+      if (total === 0) {
+        noRes.style.display = '';
+        gridCtrl.style.display = 'none';
+        return;
+      }
+      noRes.style.display = 'none';
+
+      toShow.forEach(p => {
+        const dc = DOMAIN_COLORS[p.domain];
+        const a = document.createElement('a');
+        a.className = 'project-card-link';
+        a.href = `project.html?id=${p.id}`;
+        a.innerHTML = `
+          <div class="project-card" data-domain="${p.domain}">
+            <div class="project-num">#${p.id}</div>
+            <div class="project-domain ${domainClass(p.domain)}">${p.domainLabel}</div>
+            <h4>${p.name}</h4>
+            <p>${p.tagline}</p>
+            <div class="project-tags">${tagHtml(p.techStack)}</div>
+          </div>`;
+        grid.appendChild(a);
+      });
+
+      showingEl.textContent = toShow.length;
+      totalEl.textContent = total;
+      const hasMore = !showingAll && total > toShow.length;
+      gridCtrl.style.display = total <= CARDS_PER_PAGE ? 'none' : 'flex';
+      showMoreBtn.style.display = hasMore ? '' : 'none';
+      showAllBtn.textContent = showingAll ? 'Show Less' : 'Show All';
+    }
+
+    // Filter buttons
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        visibleCount = CARDS_PER_PAGE;
+        showingAll = false;
+        render();
+      });
+    });
+
+    showMoreBtn.addEventListener('click', () => { visibleCount += CARDS_PER_PAGE; render(); });
+    showAllBtn.addEventListener('click', () => { showingAll = !showingAll; if (!showingAll) visibleCount = CARDS_PER_PAGE; render(); });
+
+    document.getElementById('search-input').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      visibleCount = CARDS_PER_PAGE;
+      showingAll = false;
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

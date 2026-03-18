@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Project | Binary Bridge Ghana</title>
+  <meta name="description" id="page-desc" content="BB100 project detail — Binary Bridge Ghana" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" id="og-title" content="Project | Binary Bridge Ghana" />
+  <meta property="og:description" id="og-desc" content="BB100 project detail — Binary Bridge Ghana" />
+  <meta property="og:url" id="og-url" content="https://binarybridgeghana.com/project.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://binarybridgeghana.com/assets/logo.png" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="twitter-title" content="Project | Binary Bridge Ghana" />
+  <meta name="twitter:description" id="twitter-desc" content="BB100 project detail — Binary Bridge Ghana" />
+  <meta name="twitter:image" content="https://binarybridgeghana.com/assets/logo.png" />
+  <meta name="twitter:site" content="@BBGhana" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .proj-hero {
+      padding: 130px 0 64px;
+      position: relative;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .proj-hero-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+    .proj-hero-content { position: relative; z-index: 1; }
+    .proj-breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 28px; font-size: 0.85rem; color: var(--text-muted); }
+    .proj-breadcrumb a { color: var(--text-muted); text-decoration: none; transition: color .2s; }
+    .proj-breadcrumb a:hover { color: var(--blue-light); }
+    .proj-breadcrumb span { opacity: 0.5; }
+    .proj-meta-row { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+    .proj-num-badge { font-family: var(--font-mono); font-size: 0.9rem; color: var(--text-muted); border: 1px solid var(--border-subtle); padding: 4px 12px; border-radius: 100px; }
+    .proj-title { font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.1; margin-bottom: 16px; }
+    .proj-tagline { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.6; }
+    .proj-body { padding: 72px 0 100px; }
+    .proj-grid { display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: start; }
+    .proj-main > * + * { margin-top: 48px; }
+    .proj-section-label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); margin-bottom: 12px; }
+    .proj-section-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 16px; }
+    .proj-description { color: var(--text-muted); line-height: 1.8; font-size: 1rem; }
+    .proj-visual {
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 40px 20px; gap: 12px; min-height: 220px;
+      margin-bottom: 24px;
+    }
+    .proj-visual-num { font-family: var(--font-mono); font-size: 3.5rem; font-weight: 800; opacity: 0.15; line-height: 1; }
+    .proj-visual-icon { font-size: 4rem; }
+    .proj-visual-name { font-size: 1rem; font-weight: 600; text-align: center; }
+    .proj-sidebar > * + * { margin-top: 20px; }
+    .sidebar-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 24px; }
+    .sidebar-card h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 16px; font-family: var(--font-mono); }
+    .tech-tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tech-tag { background: rgba(0,86,210,0.1); border: 1px solid rgba(0,86,210,0.2); color: var(--blue-light); padding: 5px 12px; border-radius: 100px; font-size: 0.8rem; font-family: var(--font-mono); }
+    .deliverables-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+    .deliverables-list li { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-secondary); }
+    .deliverables-list li svg { flex-shrink: 0; color: var(--green); }
+    .impact-card { background: linear-gradient(135deg, rgba(0,230,118,0.08) 0%, rgba(0,86,210,0.08) 100%); border: 1px solid rgba(0,230,118,0.2); border-radius: var(--radius); padding: 24px; }
+    .impact-card p { font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin: 0; }
+    .proj-nav { display: flex; gap: 16px; justify-content: space-between; margin-top: 60px; padding-top: 40px; border-top: 1px solid var(--border-subtle); }
+    .proj-nav-btn { display: flex; flex-direction: column; gap: 4px; text-decoration: none; padding: 16px 24px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); transition: border-color .2s, background .2s; flex: 1; max-width: 280px; }
+    .proj-nav-btn:hover { border-color: var(--blue); background: rgba(0,86,210,0.05); }
+    .proj-nav-btn.next { text-align: right; margin-left: auto; }
+    .proj-nav-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); font-family: var(--font-mono); }
+    .proj-nav-name { font-size: 0.95rem; font-weight: 600; color: var(--text-primary); }
+    .proj-nav-num { font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono); }
+    .github-cta { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 24px; display: flex; align-items: center; gap: 20px; margin-top: 24px; }
+    .github-cta svg { flex-shrink: 0; }
+    .github-cta-text h4 { margin-bottom: 4px; }
+    .github-cta-text p { font-size: 0.85rem; color: var(--text-muted); margin: 0; }
+    .not-found-msg { text-align: center; padding: 120px 20px; }
+    /* Domain accent override by JS */
+    .proj-hero[data-domain="digital"]     { background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0,86,210,0.18) 0%, transparent 70%); }
+    .proj-hero[data-domain="iot"]         { background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0,230,118,0.12) 0%, transparent 70%); }
+    .proj-hero[data-domain="engineering"] { background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255,111,0,0.14) 0%, transparent 70%); }
+    .proj-hero[data-domain="ai"]          { background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(156,39,176,0.15) 0%, transparent 70%); }
+    @media(max-width:768px) {
+      .proj-grid { grid-template-columns: 1fr; }
+      .proj-sidebar { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .proj-sidebar > * + * { margin-top: 0; }
+    }
+    @media(max-width:480px) { .proj-sidebar { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar" class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+        </div>
+        <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="bb100.html" class="nav-link active-link">BB 100</a></li>
+        <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+        <li><a href="index.html#team" class="nav-link">Team</a></li>
+        <li><a href="manifesto.html" class="nav-link">Manifesto</a></li>
+        <li><a href="index.html#contact" class="nav-link nav-cta">Join Us</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- CONTENT (JS-rendered) -->
+  <div id="app"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+            </div>
+            <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+          </div>
+          <p class="footer-tagline">Empowering the next generation of Ghanaian full-stack builders.</p>
+        </div>
+        <div class="footer-links-group">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="index.html#about">About BBG</a></li>
+            <li><a href="bb100.html">BB 100 Initiative</a></li>
+            <li><a href="index.html#programs">Programs</a></li>
+            <li><a href="index.html#team">Core Team</a></li>
+            <li><a href="manifesto.html">Manifesto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h5>Connect</h5>
+          <ul>
+            <li><a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="mailto:binarybridgegh@gmail.com">Email Us</a></li>
+            <li><a href="index.html#contact">Join the Team</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Binary Bridge Ghana. Built with 01s and 10s in 🇬🇭 Ghana.</p>
+        <p class="footer-motto">Build First. Bridge Always.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects-data.js"></script>
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+    const app = document.getElementById('app');
+
+    function domainDot(d) {
+      const m = {digital:'🔵',iot:'🟢',engineering:'🟠',ai:'🟣'};
+      return m[d] || '⚪';
+    }
+    function domainCls(d) { return d === 'engineering' ? 'eng' : d; }
+    function domainIcon(d) {
+      const m = {digital:'💻',iot:'📡',engineering:'🔧',ai:'🧠'};
+      return m[d] || '🔬';
+    }
+
+    function deliverables() {
+      const items = ['Source Code (GitHub repo)','Circuit Diagram (Fritzing / KiCad)','Bill of Materials (BOM)','Setup & Installation Guide','Deployment Instructions','Project Documentation (README)'];
+      return items.map(i => `<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>${i}</li>`).join('');
+    }
+
+    if (!id) {
+      window.location.href = 'bb100.html';
+    } else {
+      const p = getProject(id);
+      if (!p) {
+        app.innerHTML = `<div class="container"><div class="not-found-msg"><h2>Project not found</h2><p>No project with ID ${id}. <a href="bb100.html" class="btn btn-secondary" style="margin-top:16px;display:inline-flex">← Back to BB 100</a></p></div></div>`;
+      } else {
+        const idx = BB100_PROJECTS.indexOf(p);
+        const prev = idx > 0 ? BB100_PROJECTS[idx - 1] : null;
+        const next = idx < BB100_PROJECTS.length - 1 ? BB100_PROJECTS[idx + 1] : null;
+        const dc = DOMAIN_COLORS[p.domain];
+
+        document.getElementById('page-title').textContent = `#${p.id} ${p.name} | Binary Bridge Ghana`;
+        document.getElementById('page-desc').content = p.tagline;
+
+        // Update SEO tags dynamically
+        const titleStr = `#${p.id} ${p.name} | Binary Bridge Ghana`;
+        const descStr = p.tagline;
+        const urlStr = `https://binarybridgeghana.com/project.html?id=${p.id}`;
+
+        document.getElementById('og-title').content = titleStr;
+        document.getElementById('og-desc').content = descStr;
+        document.getElementById('og-url').content = urlStr;
+        document.getElementById('twitter-title').content = titleStr;
+        document.getElementById('twitter-desc').content = descStr;
+        const prevHtml = prev ? `<a class="proj-nav-btn prev" href="project.html?id=${prev.id}"><span class="proj-nav-label">← Previous</span><span class="proj-nav-name">${prev.name}</span><span class="proj-nav-num">#${prev.id}</span></a>` : '<span></span>';
+        const nextHtml = next ? `<a class="proj-nav-btn next" href="project.html?id=${next.id}"><span class="proj-nav-label">Next →</span><span class="proj-nav-name">${next.name}</span><span class="proj-nav-num">#${next.id}</span></a>` : '<span></span>';
+
+        app.innerHTML = `
+          <!-- HERO -->
+          <section class="proj-hero" data-domain="${p.domain}">
+            <div class="container proj-hero-content">
+              <div class="proj-breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="bb100.html">BB 100</a>
+                <span>/</span>
+                <span style="color:var(--text-secondary)">#${p.id} ${p.name}</span>
+              </div>
+              <div class="proj-meta-row">
+                <span class="proj-num-badge">#${p.id}</span>
+                <div class="project-domain ${domainCls(p.domain)}">${domainDot(p.domain)} ${dc.label.replace(/^[^ ]+ /,'')}</div>
+              </div>
+              <h1 class="proj-title">${p.name}</h1>
+              <p class="proj-tagline">${p.tagline}</p>
+            </div>
+          </section>
+
+          <!-- BODY -->
+          <section class="proj-body">
+            <div class="container">
+              <div class="proj-grid">
+                <div class="proj-main">
+                  <!-- Description -->
+                  <div>
+                    <div class="proj-section-label">About This Project</div>
+                    <h2 class="proj-section-title">What Is ${p.name}?</h2>
+                    <p class="proj-description">${p.description}</p>
+                  </div>
+                  <!-- Use Case -->
+                  <div>
+                    <div class="proj-section-label">The Problem</div>
+                    <h2 class="proj-section-title">Why This Matters for Ghana</h2>
+                    <p class="proj-description">${p.useCase}</p>
+                  </div>
+                  <!-- Impact -->
+                  <div>
+                    <div class="proj-section-label">Community Impact</div>
+                    <div class="impact-card">
+                      <p>${p.impact}</p>
+                    </div>
+                  </div>
+                  <!-- Deliverables -->
+                  <div>
+                    <div class="proj-section-label">BB 100 Requirements</div>
+                    <h2 class="proj-section-title">Every Project Must Include</h2>
+                    <ul class="deliverables-list">${deliverables()}</ul>
+                  </div>
+                  <!-- Nav -->
+                  <div class="proj-nav">${prevHtml}${nextHtml}</div>
+                </div>
+
+                <div class="proj-sidebar">
+                  <!-- Visual card -->
+                  <div class="proj-visual">
+                    <div class="proj-visual-num">${p.id}</div>
+                    <div class="proj-visual-icon">${domainIcon(p.domain)}</div>
+                    <div class="proj-visual-name">${p.name}</div>
+                  </div>
+
+                  <!-- Tech Stack -->
+                  <div class="sidebar-card">
+                    <h4>Tech Stack</h4>
+                    <div class="tech-tag-list">${p.techStack.map(t => `<span class="tech-tag">${t}</span>`).join('')}</div>
+                  </div>
+
+                  <!-- Category -->
+                  <div class="sidebar-card">
+                    <h4>Category</h4>
+                    <div class="project-domain ${domainCls(p.domain)}" style="margin:0">${dc.label}</div>
+                  </div>
+
+                  <!-- GitHub CTA -->
+                  <div class="github-cta">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--text-secondary)"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                    <div class="github-cta-text">
+                      <h4>Open Source</h4>
+                      <p>All code on <a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer" style="color:var(--blue-light)">github.com/binarybridgegh</a></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>`;
+      }
+    }
+  </script>
+</body>
+</html>

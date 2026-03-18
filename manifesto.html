@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Binary Bridge Ghana Manifesto — our commitments, philosophy, and the principles that drive the BB 100 movement." />
+  <title>Manifesto | Binary Bridge Ghana</title>
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Manifesto | Binary Bridge Ghana" />
+  <meta property="og:description" content="The Binary Bridge Ghana Manifesto — our commitments, philosophy, and the principles that drive the BB 100 movement." />
+  <meta property="og:url" content="https://binarybridgeghana.com/manifesto.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://binarybridgeghana.com/assets/logo.png" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Manifesto | Binary Bridge Ghana" />
+  <meta name="twitter:description" content="The Binary Bridge Ghana Manifesto — our commitments, philosophy, and the principles that drive the BB 100 movement." />
+  <meta name="twitter:image" content="https://binarybridgeghana.com/assets/logo.png" />
+  <meta name="twitter:site" content="@BBGhana" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .manifesto-hero {
+      padding: 140px 0 80px;
+      text-align: center;
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(255,111,0,0.15) 0%, rgba(0,86,210,0.1) 50%, transparent 80%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .manifesto-hero .section-label { justify-content: center; }
+    .manifesto-hero h1 { font-size: clamp(2.8rem,7vw,5rem); font-weight: 900; line-height: 1.08; margin-bottom: 20px; }
+    .manifesto-hero .hero-sub { font-size: 1.1rem; color: var(--text-muted); max-width: 540px; margin: 0 auto; line-height: 1.7; }
+    .manifesto-body { padding: 80px 0 120px; }
+    .manifesto-container { max-width: 780px; margin: 0 auto; }
+    .manifesto-section { margin-bottom: 72px; }
+    .manifesto-number { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+    .manifesto-section h2 { font-size: 1.9rem; font-weight: 800; margin-bottom: 24px; line-height: 1.2; }
+    .manifesto-section p { color: var(--text-muted); line-height: 1.85; font-size: 1rem; margin-bottom: 16px; }
+    .manifesto-section p:last-child { margin-bottom: 0; }
+    .manifesto-section p strong { color: var(--text-primary); }
+    .manifesto-divider { border: none; border-top: 1px solid var(--border-subtle); margin: 64px 0; }
+    .commitment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
+    .commitment-card {
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius); padding: 24px;
+      transition: border-color .2s;
+    }
+    .commitment-card:hover { border-color: var(--blue); }
+    .commitment-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--green); margin-bottom: 10px; }
+    .commitment-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .commitment-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; margin: 0; }
+    .value-row { display: flex; align-items: flex-start; gap: 20px; padding: 28px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); margin-bottom: 16px; }
+    .value-icon { font-size: 2rem; flex-shrink: 0; }
+    .value-row h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+    .value-row p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; margin: 0; }
+    .manifesto-quote {
+      border-left: 3px solid var(--orange); padding: 24px 32px;
+      background: rgba(255,111,0,0.05); border-radius: 0 12px 12px 0;
+      margin: 40px 0;
+    }
+    .manifesto-quote blockquote { font-size: 1.25rem; font-weight: 600; line-height: 1.55; margin: 0 0 12px; font-style: italic; }
+    .manifesto-quote cite { font-size: 0.82rem; color: var(--text-muted); font-style: normal; font-family: var(--font-mono); }
+    .manifesto-signature {
+      text-align: center; margin-top: 80px; padding: 64px 40px;
+      background: linear-gradient(135deg, rgba(0,86,210,0.08) 0%, rgba(0,230,118,0.06) 100%);
+      border: 1px solid var(--border-subtle); border-radius: 20px;
+    }
+    .manifesto-signature h2 { font-size: 2.4rem; font-weight: 900; margin-bottom: 16px; }
+    .manifesto-signature p { color: var(--text-muted); max-width: 520px; margin: 0 auto 32px; line-height: 1.7; }
+    .sig-line { font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); margin-top: 32px; opacity: 0.6; }
+    @media(max-width:600px) { .commitment-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav id="navbar" class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+        </div>
+        <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="bb100.html" class="nav-link">BB 100</a></li>
+        <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+        <li><a href="index.html#team" class="nav-link">Team</a></li>
+        <li><a href="manifesto.html" class="nav-link active-link">Manifesto</a></li>
+        <li><a href="index.html#contact" class="nav-link nav-cta">Join Us</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="manifesto-hero">
+    <div class="container">
+      <div class="section-label">Our Declaration</div>
+      <h1>The <span class="gradient-text">Binary Bridge</span><br>Manifesto</h1>
+      <p class="hero-sub">We are not just learning to code. We are building the infrastructure of Ghana's future — one project at a time.</p>
+    </div>
+  </section>
+
+  <!-- BODY -->
+  <main class="manifesto-body">
+    <div class="container">
+      <div class="manifesto-container">
+
+        <!-- 01 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">01 — The Problem</div>
+          <h2>Ghana Has The Talent. We're Missing The Bridge.</h2>
+          <p>For decades, Ghana's educational system has produced thousands of ICT graduates — brilliant minds who understand theory, who can ace examinations, who can explain algorithms on paper. But too many of them face a crisis the moment they leave the classroom: the gap between <strong>knowing and building</strong>.</p>
+          <p>Companies want engineers who have shipped products. Startups want founders who have built systems. The world wants builders. And our classrooms — through no fault of their own — were not designed to produce them.</p>
+          <p>This is not a talent problem. This is a bridge problem. And we are that bridge.</p>
+        </div>
+
+        <hr class="manifesto-divider" />
+
+        <!-- 02 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">02 — What We Believe</div>
+          <h2>Engineering Is a Contact Sport.</h2>
+          <div class="manifesto-quote">
+            <blockquote>"The best way to learn engineering is to engineer things."</blockquote>
+            <cite>— The Binary Bridge principle</cite>
+          </div>
+          <p>We believe that theory without practice is noise. We believe that a working prototype teaches more than a thousand lectures. We believe that the act of <strong>building something real</strong> — something that breaks, gets debugged, gets shipped, and gets used by real people — is the most powerful education available.</p>
+          <p>We believe that Ghana's greatest untapped resource is not oil, not cocoa, not gold — it is <strong>the human mind</strong>. And we believe that mind, when given the right tools, environment, and challenge, will build incredible things.</p>
+          <p>We believe in <strong>open source</strong> because knowledge that is locked up dies. Knowledge that is shared builds civilizations.</p>
+        </div>
+
+        <hr class="manifesto-divider" />
+
+        <!-- 03 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">03 — Our Commitments</div>
+          <h2>10 Things We Commit To, Always.</h2>
+          <div class="commitment-grid">
+            <div class="commitment-card">
+              <div class="commitment-num">C-01</div>
+              <h4>Build First</h4>
+              <p>Every idea we discuss will be prototyped. We do not hold meetings about ideas we haven't started building.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-02</div>
+              <h4>Open Source Everything</h4>
+              <p>All 100 BB projects will be publicly available on GitHub under open licenses. Forever.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-03</div>
+              <h4>Document Deeply</h4>
+              <p>Every project ships with full documentation: READMEs, circuit diagrams, BOMs, and deployment guides.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-04</div>
+              <h4>Solve Local Problems</h4>
+              <p>Every project must address a real Ghanaian challenge. We are not building for Silicon Valley — we are building for Accra, Kumasi, Tamale, and beyond.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-05</div>
+              <h4>No Gatekeeping</h4>
+              <p>Our knowledge, workshops, and resources are free. We do not lock our community behind paywalls.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-06</div>
+              <h4>Embrace Failure Early</h4>
+              <p>We prefer fast, cheap failures in the lab over expensive failures in the market. Debug relentlessly.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-07</div>
+              <h4>Celebrate the Maker</h4>
+              <p>Every builder who contributes is credited, recognized, and celebrated — regardless of skill level.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-08</div>
+              <h4>Cross Disciplines</h4>
+              <p>The best solutions combine hardware and software. We do both. We do not silo ourselves.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-09</div>
+              <h4>Teach While Building</h4>
+              <p>Every project is a teaching tool. We write tutorials, record sessions, and explain our thinking out loud.</p>
+            </div>
+            <div class="commitment-card">
+              <div class="commitment-num">C-10</div>
+              <h4>Bridge, Not Compete</h4>
+              <p>We collaborate with other Ghana tech communities. A rising tide lifts all boats.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="manifesto-divider" />
+
+        <!-- 04 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">04 — Core Values (The 4 B's)</div>
+          <h2>Four Principles. One Direction.</h2>
+          <div class="value-row">
+            <div class="value-icon">🔨</div>
+            <div>
+              <h3>Build First</h3>
+              <p>Action precedes perfection. We ship imperfect things, learn from them, and iterate into excellence. Every great system started as a rough prototype. Start ugly. Finish proud.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-icon">🌉</div>
+            <div>
+              <h3>Bridge the Gap</h3>
+              <p>Between graduate and engineer. Between idea and product. Between classroom and workshop. Between Ghana and the global tech stage. We exist to close these distances.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-icon">⚡</div>
+            <div>
+              <h3>Binary Integrity</h3>
+              <p>Binary is 0 and 1 — no in-between. We apply this to our standards: our code either works or it doesn't. Our documentation either exists or it doesn't. Our community is either welcoming or it isn't. We choose 1, every time.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-icon">🚀</div>
+            <div>
+              <h3>Bold Innovation</h3>
+              <p>We do not wait for permission to build the future. We experiment with AI, IoT, and emerging technology applied to Ghanaian contexts that most people haven't imagined yet. Audacity is a feature.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="manifesto-divider" />
+
+        <!-- 05 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">05 — The BB 100</div>
+          <h2>100 Projects. One Statement.</h2>
+          <p>The BB 100 is not just a project list. It is a <strong>declaration</strong>. It says: Ghana has engineers capable of building 100 open-source solutions across digital systems, IoT, engineering hardware, and AI. It says we can document them, share them, and teach others to replicate and improve them.</p>
+          <p>Each of the 100 projects is chosen because it solves a real, specific problem affecting real Ghanaians. From a smart water tank that sends you an SMS when you're about to run dry, to an AI tutor that helps students prepare for WAEC, to a Kente pattern generator that uses machine learning to preserve our cultural heritage — these are not academic exercises.</p>
+          <p><strong>These are prototypes of the future Ghana we are building.</strong></p>
+          <div style="margin-top:24px">
+            <a href="bb100.html" class="btn btn-primary">Explore All 100 Projects →</a>
+          </div>
+        </div>
+
+        <hr class="manifesto-divider" />
+
+        <!-- 06 -->
+        <div class="manifesto-section">
+          <div class="manifesto-number">06 — Who We Are For</div>
+          <h2>This is for the builder who hasn't shipped yet.</h2>
+          <p>You are sitting in a lecture hall in Kumasi, or a computer lab in Accra, or your family home in Tamale. You understand programming. You've studied circuits. You've read about AI. You have ideas — real ideas, ideas that could matter.</p>
+          <p>But you haven't built anything yet. Not because you can't. Because <strong>no one showed you the path</strong>. Because there was no community holding you accountable. Because you didn't know where to start.</p>
+          <p>This manifesto — and this community — is for you. Binary Bridge Ghana exists to give you the environment, the projects, the collaborators, and the mentorship to move from learner to engineer. Come as a student. Leave as a builder.</p>
+        </div>
+
+        <!-- SIGNATURE -->
+        <div class="manifesto-signature">
+          <div class="section-label" style="justify-content:center">Our Pledge</div>
+          <h2 class="gradient-text">Build First. Bridge Always.</h2>
+          <p>We pledge to ship. To document. To share. To teach. To build solutions that matter for the people of Ghana — until the bridge is strong enough to carry everyone across.</p>
+          <a href="index.html#contact" class="btn btn-primary" style="margin-bottom:8px">Join the Movement</a>
+          <a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer" class="btn btn-secondary">Star Us on GitHub</a>
+          <div class="sig-line">Binary Bridge Ghana · binarybridgegh@gmail.com · github.com/binarybridgegh</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <img src="assets/logo.png" class="logo-img" alt="BBG Logo">
+            </div>
+            <div class="logo-text"><span class="logo-main">Binary Bridge</span><span class="logo-sub">Ghana</span></div>
+          </div>
+          <p class="footer-tagline">Empowering the next generation of Ghanaian full-stack builders.</p>
+        </div>
+        <div class="footer-links-group">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="index.html#about">About BBG</a></li>
+            <li><a href="bb100.html">BB 100 Initiative</a></li>
+            <li><a href="index.html#programs">Programs</a></li>
+            <li><a href="index.html#team">Core Team</a></li>
+            <li><a href="manifesto.html">Manifesto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h5>Connect</h5>
+          <ul>
+            <li><a href="https://github.com/binarybridgegh" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="mailto:binarybridgegh@gmail.com">Email Us</a></li>
+            <li><a href="index.html#contact">Join the Team</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Binary Bridge Ghana. Built with 01s and 10s in 🇬🇭 Ghana.</p>
+        <p class="footer-motto">Build First. Bridge Always.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
